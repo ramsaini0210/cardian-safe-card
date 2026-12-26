@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cardian-safe-card.onrender.com/sitemap.xml
